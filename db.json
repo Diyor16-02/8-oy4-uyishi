@@ -1,0 +1,18 @@
+{
+    "users": [
+      { "id": "1", "username": "nuriya123", "password": "123" },
+      { "id": "2", "username": "sevara123", "password": "123" }
+    ],
+    "category": [
+      { "id": "1", "name": "Smartphones" },
+      { "id": "2", "name": "Laptop" },
+      { "id": "3", "name": "Headphones" },
+      { "id": "4", "name": "PC" }
+    ],
+    "products": [
+      { "id": "1", "name": "Macbook M4", "price": "800", "categoryId": "2" },
+      { "id": "2", "name": "Iphone 17 Pro", "price": "1200", "categoryId": "1" },
+      { "id": "3", "name": "Apple Airpods", "price": "200", "categoryId": "3" },
+      { "id": "4", "name": "Mac Mini PC", "price": "340", "categoryId": "4" }
+    ]
+  }
